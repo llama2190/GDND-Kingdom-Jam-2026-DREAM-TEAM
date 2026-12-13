@@ -1,0 +1,1448 @@
+{
+  "character_animations": {
+    "red": {
+      "idle": {
+        "fps": 5,
+        "loop": true,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/red/idle/red_idle_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/idle/red_idle_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/idle/red_idle_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/idle/red_idle_04_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/idle/red_idle_05_64x64.png"
+        ]
+      },
+      "run": {
+        "fps": 15,
+        "loop": true,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/red/run/red_run_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/run/red_run_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/run/red_run_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/run/red_run_04_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/run/red_run_05_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/run/red_run_06_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/run/red_run_07_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/run/red_run_08_64x64.png"
+        ]
+      },
+      "jump": {
+        "fps": 16,
+        "loop": false,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/red/jump/red_jump_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/jump/red_jump_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/jump/red_jump_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/jump/red_jump_04_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/jump/red_jump_05_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/jump/red_jump_06_64x64.png"
+        ]
+      },
+      "fall": {
+        "fps": 10,
+        "loop": false,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/red/fall/red_fall_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/fall/red_fall_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/fall/red_fall_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/fall/red_fall_04_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/fall/red_fall_05_64x64.png"
+        ]
+      },
+      "land": {
+        "fps": 18,
+        "loop": false,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/red/land/red_land_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/land/red_land_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/land/red_land_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/land/red_land_04_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/land/red_land_05_64x64.png"
+        ]
+      },
+      "pull": {
+        "fps": 12,
+        "loop": true,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/red/pull/red_pull_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/pull/red_pull_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/pull/red_pull_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/pull/red_pull_04_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/pull/red_pull_05_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/pull/red_pull_06_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/pull/red_pull_07_64x64.png"
+        ]
+      },
+      "repel": {
+        "fps": 15,
+        "loop": true,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/red/repel/red_repel_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/repel/red_repel_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/repel/red_repel_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/repel/red_repel_04_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/repel/red_repel_05_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/repel/red_repel_06_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/repel/red_repel_07_64x64.png"
+        ]
+      },
+      "floor_boost": {
+        "fps": 15,
+        "loop": false,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/red/floor_boost/red_floor_boost_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/floor_boost/red_floor_boost_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/floor_boost/red_floor_boost_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/floor_boost/red_floor_boost_04_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/floor_boost/red_floor_boost_05_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/floor_boost/red_floor_boost_06_64x64.png"
+        ]
+      },
+      "partner_lift": {
+        "fps": 13,
+        "loop": false,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/red/partner_lift/red_partner_lift_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/partner_lift/red_partner_lift_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/partner_lift/red_partner_lift_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/partner_lift/red_partner_lift_04_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/partner_lift/red_partner_lift_05_64x64.png"
+        ]
+      },
+      "bullet_deflect": {
+        "fps": 17,
+        "loop": false,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/red/bullet_deflect/red_bullet_deflect_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/bullet_deflect/red_bullet_deflect_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/bullet_deflect/red_bullet_deflect_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/bullet_deflect/red_bullet_deflect_04_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/bullet_deflect/red_bullet_deflect_05_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/bullet_deflect/red_bullet_deflect_06_64x64.png"
+        ]
+      },
+      "hit": {
+        "fps": 14,
+        "loop": false,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/red/hit/red_hit_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/hit/red_hit_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/hit/red_hit_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/red/hit/red_hit_04_64x64.png"
+        ]
+      }
+    },
+    "blue": {
+      "idle": {
+        "fps": 5,
+        "loop": true,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/blue/idle/blue_idle_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/idle/blue_idle_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/idle/blue_idle_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/idle/blue_idle_04_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/idle/blue_idle_05_64x64.png"
+        ]
+      },
+      "run": {
+        "fps": 15,
+        "loop": true,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/blue/run/blue_run_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/run/blue_run_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/run/blue_run_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/run/blue_run_04_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/run/blue_run_05_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/run/blue_run_06_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/run/blue_run_07_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/run/blue_run_08_64x64.png"
+        ]
+      },
+      "jump": {
+        "fps": 16,
+        "loop": false,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/blue/jump/blue_jump_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/jump/blue_jump_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/jump/blue_jump_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/jump/blue_jump_04_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/jump/blue_jump_05_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/jump/blue_jump_06_64x64.png"
+        ]
+      },
+      "fall": {
+        "fps": 10,
+        "loop": false,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/blue/fall/blue_fall_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/fall/blue_fall_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/fall/blue_fall_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/fall/blue_fall_04_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/fall/blue_fall_05_64x64.png"
+        ]
+      },
+      "land": {
+        "fps": 18,
+        "loop": false,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/blue/land/blue_land_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/land/blue_land_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/land/blue_land_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/land/blue_land_04_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/land/blue_land_05_64x64.png"
+        ]
+      },
+      "pull": {
+        "fps": 12,
+        "loop": true,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/blue/pull/blue_pull_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/pull/blue_pull_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/pull/blue_pull_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/pull/blue_pull_04_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/pull/blue_pull_05_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/pull/blue_pull_06_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/pull/blue_pull_07_64x64.png"
+        ]
+      },
+      "repel": {
+        "fps": 15,
+        "loop": true,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/blue/repel/blue_repel_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/repel/blue_repel_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/repel/blue_repel_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/repel/blue_repel_04_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/repel/blue_repel_05_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/repel/blue_repel_06_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/repel/blue_repel_07_64x64.png"
+        ]
+      },
+      "floor_boost": {
+        "fps": 15,
+        "loop": false,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/blue/floor_boost/blue_floor_boost_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/floor_boost/blue_floor_boost_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/floor_boost/blue_floor_boost_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/floor_boost/blue_floor_boost_04_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/floor_boost/blue_floor_boost_05_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/floor_boost/blue_floor_boost_06_64x64.png"
+        ]
+      },
+      "partner_lift": {
+        "fps": 13,
+        "loop": false,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/blue/partner_lift/blue_partner_lift_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/partner_lift/blue_partner_lift_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/partner_lift/blue_partner_lift_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/partner_lift/blue_partner_lift_04_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/partner_lift/blue_partner_lift_05_64x64.png"
+        ]
+      },
+      "bullet_deflect": {
+        "fps": 17,
+        "loop": false,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/blue/bullet_deflect/blue_bullet_deflect_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/bullet_deflect/blue_bullet_deflect_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/bullet_deflect/blue_bullet_deflect_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/bullet_deflect/blue_bullet_deflect_04_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/bullet_deflect/blue_bullet_deflect_05_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/bullet_deflect/blue_bullet_deflect_06_64x64.png"
+        ]
+      },
+      "hit": {
+        "fps": 14,
+        "loop": false,
+        "pivot_bottom_left_px": [
+          32,
+          16
+        ],
+        "frames": [
+          "Assets/TheBond/SpriteArt/Characters/blue/hit/blue_hit_01_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/hit/blue_hit_02_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/hit/blue_hit_03_64x64.png",
+          "Assets/TheBond/SpriteArt/Characters/blue/hit/blue_hit_04_64x64.png"
+        ]
+      }
+    }
+  },
+  "gates": {
+    "Dirt": {
+      "pivot_bottom_left_px": [
+        32,
+        2
+      ],
+      "frames": [
+        "Assets/TheBond/SpriteArt/Props/Dirt/Gate/Dirt_Gate_00_64x64.png",
+        "Assets/TheBond/SpriteArt/Props/Dirt/Gate/Dirt_Gate_01_64x64.png",
+        "Assets/TheBond/SpriteArt/Props/Dirt/Gate/Dirt_Gate_02_64x64.png",
+        "Assets/TheBond/SpriteArt/Props/Dirt/Gate/Dirt_Gate_03_64x64.png",
+        "Assets/TheBond/SpriteArt/Props/Dirt/Gate/Dirt_Gate_04_64x64.png",
+        "Assets/TheBond/SpriteArt/Props/Dirt/Gate/Dirt_Gate_05_64x64.png",
+        "Assets/TheBond/SpriteArt/Props/Dirt/Gate/Dirt_Gate_06_64x64.png",
+        "Assets/TheBond/SpriteArt/Props/Dirt/Gate/Dirt_Gate_07_64x64.png"
+      ]
+    },
+    "Snow": {
+      "pivot_bottom_left_px": [
+        32,
+        2
+      ],
+      "frames": [
+        "Assets/TheBond/SpriteArt/Props/Snow/Gate/Snow_Gate_00_64x64.png",
+        "Assets/TheBond/SpriteArt/Props/Snow/Gate/Snow_Gate_01_64x64.png",
+        "Assets/TheBond/SpriteArt/Props/Snow/Gate/Snow_Gate_02_64x64.png",
+        "Assets/TheBond/SpriteArt/Props/Snow/Gate/Snow_Gate_03_64x64.png",
+        "Assets/TheBond/SpriteArt/Props/Snow/Gate/Snow_Gate_04_64x64.png",
+        "Assets/TheBond/SpriteArt/Props/Snow/Gate/Snow_Gate_05_64x64.png",
+        "Assets/TheBond/SpriteArt/Props/Snow/Gate/Snow_Gate_06_64x64.png",
+        "Assets/TheBond/SpriteArt/Props/Snow/Gate/Snow_Gate_07_64x64.png"
+      ]
+    }
+  },
+  "images": [
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/idle/red_idle_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/idle/red_idle_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/idle/red_idle_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/idle/red_idle_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/idle/red_idle_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/run/red_run_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/run/red_run_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/run/red_run_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/run/red_run_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/run/red_run_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/run/red_run_06_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/run/red_run_07_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/run/red_run_08_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/jump/red_jump_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/jump/red_jump_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/jump/red_jump_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/jump/red_jump_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/jump/red_jump_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/jump/red_jump_06_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/fall/red_fall_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/fall/red_fall_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/fall/red_fall_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/fall/red_fall_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/fall/red_fall_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/land/red_land_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/land/red_land_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/land/red_land_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/land/red_land_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/land/red_land_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/pull/red_pull_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/pull/red_pull_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/pull/red_pull_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/pull/red_pull_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/pull/red_pull_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/pull/red_pull_06_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/pull/red_pull_07_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/repel/red_repel_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/repel/red_repel_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/repel/red_repel_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/repel/red_repel_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/repel/red_repel_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/repel/red_repel_06_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/repel/red_repel_07_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/floor_boost/red_floor_boost_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/floor_boost/red_floor_boost_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/floor_boost/red_floor_boost_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/floor_boost/red_floor_boost_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/floor_boost/red_floor_boost_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/floor_boost/red_floor_boost_06_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/partner_lift/red_partner_lift_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/partner_lift/red_partner_lift_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/partner_lift/red_partner_lift_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/partner_lift/red_partner_lift_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/partner_lift/red_partner_lift_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/bullet_deflect/red_bullet_deflect_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/bullet_deflect/red_bullet_deflect_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/bullet_deflect/red_bullet_deflect_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/bullet_deflect/red_bullet_deflect_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/bullet_deflect/red_bullet_deflect_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/bullet_deflect/red_bullet_deflect_06_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/hit/red_hit_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/hit/red_hit_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/hit/red_hit_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/red/hit/red_hit_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/idle/blue_idle_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/idle/blue_idle_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/idle/blue_idle_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/idle/blue_idle_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/idle/blue_idle_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/run/blue_run_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/run/blue_run_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/run/blue_run_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/run/blue_run_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/run/blue_run_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/run/blue_run_06_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/run/blue_run_07_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/run/blue_run_08_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/jump/blue_jump_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/jump/blue_jump_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/jump/blue_jump_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/jump/blue_jump_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/jump/blue_jump_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/jump/blue_jump_06_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/fall/blue_fall_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/fall/blue_fall_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/fall/blue_fall_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/fall/blue_fall_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/fall/blue_fall_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/land/blue_land_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/land/blue_land_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/land/blue_land_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/land/blue_land_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/land/blue_land_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/pull/blue_pull_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/pull/blue_pull_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/pull/blue_pull_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/pull/blue_pull_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/pull/blue_pull_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/pull/blue_pull_06_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/pull/blue_pull_07_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/repel/blue_repel_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/repel/blue_repel_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/repel/blue_repel_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/repel/blue_repel_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/repel/blue_repel_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/repel/blue_repel_06_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/repel/blue_repel_07_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/floor_boost/blue_floor_boost_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/floor_boost/blue_floor_boost_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/floor_boost/blue_floor_boost_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/floor_boost/blue_floor_boost_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/floor_boost/blue_floor_boost_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/floor_boost/blue_floor_boost_06_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/partner_lift/blue_partner_lift_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/partner_lift/blue_partner_lift_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/partner_lift/blue_partner_lift_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/partner_lift/blue_partner_lift_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/partner_lift/blue_partner_lift_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/bullet_deflect/blue_bullet_deflect_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/bullet_deflect/blue_bullet_deflect_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/bullet_deflect/blue_bullet_deflect_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/bullet_deflect/blue_bullet_deflect_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/bullet_deflect/blue_bullet_deflect_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/bullet_deflect/blue_bullet_deflect_06_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/hit/blue_hit_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/hit/blue_hit_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/hit/blue_hit_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Characters/blue/hit/blue_hit_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Platforms/Bidirectional_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 8
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Platforms/Dirt_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 8
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Platforms/Magnetic_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 8
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Platforms/MagneticBlue_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 8
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Platforms/MagneticRed_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 8
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Platforms/PullOnly_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 8
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Platforms/RepelOnly_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 8
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Platforms/Snow_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 8
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Dirt/Dirt_Banner_32x32.png",
+      "width": 32,
+      "height": 32,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Dirt/Dirt_Crate_32x32.png",
+      "width": 32,
+      "height": 32,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Dirt/Gate/Dirt_Gate_00_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Dirt/Gate/Dirt_Gate_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Dirt/Gate/Dirt_Gate_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Dirt/Gate/Dirt_Gate_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Dirt/Gate/Dirt_Gate_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Dirt/Gate/Dirt_Gate_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Dirt/Gate/Dirt_Gate_06_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Dirt/Gate/Dirt_Gate_07_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Dirt/Dirt_Spikes_32x32.png",
+      "width": 32,
+      "height": 32,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Dirt/Dirt_Switch_32x32.png",
+      "width": 32,
+      "height": 32,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Snow/Snow_Banner_32x32.png",
+      "width": 32,
+      "height": 32,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Snow/Snow_Crate_32x32.png",
+      "width": 32,
+      "height": 32,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Snow/Gate/Snow_Gate_00_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Snow/Gate/Snow_Gate_01_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Snow/Gate/Snow_Gate_02_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Snow/Gate/Snow_Gate_03_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Snow/Gate/Snow_Gate_04_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Snow/Gate/Snow_Gate_05_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Snow/Gate/Snow_Gate_06_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Snow/Gate/Snow_Gate_07_64x64.png",
+      "width": 64,
+      "height": 64,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Snow/Snow_Spikes_32x32.png",
+      "width": 32,
+      "height": 32,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Props/Snow/Snow_Switch_32x32.png",
+      "width": 32,
+      "height": 32,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Details/BondDot_32x32.png",
+      "width": 32,
+      "height": 32,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Details/BondKnot_32x32.png",
+      "width": 32,
+      "height": 32,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Backgrounds/Details/DirtCloud_97x12.png",
+      "width": 97,
+      "height": 12,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Details/Leaf_32x32.png",
+      "width": 32,
+      "height": 32,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Backgrounds/Details/SnowCloud_97x12.png",
+      "width": 97,
+      "height": 12,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Details/Snowflake_32x32.png",
+      "width": 32,
+      "height": 32,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Backgrounds/Dirt/Foreground_480x270.png",
+      "width": 480,
+      "height": 270,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Backgrounds/Dirt/Full_480x270.png",
+      "width": 480,
+      "height": 270,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Backgrounds/Dirt/Keep_480x270.png",
+      "width": 480,
+      "height": 270,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Backgrounds/Dirt/Mountains_480x270.png",
+      "width": 480,
+      "height": 270,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Backgrounds/Dirt/Sky_480x270.png",
+      "width": 480,
+      "height": 270,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Backgrounds/Snow/Foreground_480x270.png",
+      "width": 480,
+      "height": 270,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Backgrounds/Snow/Full_480x270.png",
+      "width": 480,
+      "height": 270,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Backgrounds/Snow/Keep_480x270.png",
+      "width": 480,
+      "height": 270,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Backgrounds/Snow/Mountains_480x270.png",
+      "width": 480,
+      "height": 270,
+      "border": 0
+    },
+    {
+      "path": "Assets/TheBond/SpriteArt/Backgrounds/Snow/Sky_480x270.png",
+      "width": 480,
+      "height": 270,
+      "border": 0
+    }
+  ]
+}

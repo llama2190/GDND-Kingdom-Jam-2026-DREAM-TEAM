@@ -1,0 +1,237 @@
+{
+    "mode": "Explore",
+    "started": "2026-12-13 04:13:32",
+    "speed": 4.0,
+    "runsPerLevel": 3,
+    "seed": 0,
+    "levels": [
+        {
+            "scene": "FirstScene",
+            "note": "sinematik sahne, atlandı",
+            "runs": [
+                {
+                    "index": 0,
+                    "outcome": "Skipped",
+                    "seconds": 0.0,
+                    "progress": 0.0,
+                    "personality": "",
+                    "deaths": [],
+                    "faints": [],
+                    "errors": 0,
+                    "longestFaint": 0.0
+                }
+            ],
+            "frames": 0,
+            "hitches": 0,
+            "worstFrameMs": 0.0,
+            "frameMsSum": 0.0,
+            "worstX": 0.0,
+            "worstY": 0.0
+        },
+        {
+            "scene": "Game",
+            "note": "sahnede LevelFinish yok: bölüm bitirilemez",
+            "runs": [
+                {
+                    "index": 0,
+                    "outcome": "Timeout",
+                    "seconds": 45.0032958984375,
+                    "progress": 0.13221420347690583,
+                    "personality": "K:temkinli zıpla=0.01 mıknatıs=0.4 bekler | M:temkinli zıpla=0.08 mıknatıs=0.6 bekler",
+                    "deaths": [],
+                    "faints": [],
+                    "errors": 0,
+                    "longestFaint": 0.0
+                },
+                {
+                    "index": 1,
+                    "outcome": "Timeout",
+                    "seconds": 45.00322341918945,
+                    "progress": 0.1321864277124405,
+                    "personality": "K:temkinli zıpla=0.04 mıknatıs=0.3 bekler | M:temkinli zıpla=0.04 mıknatıs=0.3 bekler",
+                    "deaths": [],
+                    "faints": [],
+                    "errors": 0,
+                    "longestFaint": 0.0
+                }
+            ],
+            "frames": 17693,
+            "hitches": 0,
+            "worstFrameMs": 8.403897285461426,
+            "frameMsSum": 22252.775390625,
+            "worstX": -8.06723690032959,
+            "worstY": -5.465970993041992
+        },
+        {
+            "scene": "Level2",
+            "note": "",
+            "runs": [
+                {
+                    "index": 0,
+                    "outcome": "Died",
+                    "seconds": 4.3565521240234379,
+                    "progress": 0.4780023694038391,
+                    "personality": "K:temkinli zıpla=0.04 mıknatıs=0.9 bekler | M:temkinli zıpla=0.08 mıknatıs=0.9 bekler",
+                    "deaths": [
+                        {
+                            "who": "Kırmızı",
+                            "x": 11.111632347106934,
+                            "y": -4.414840221405029,
+                            "near": "Spikes",
+                            "t": 4.306846618652344
+                        }
+                    ],
+                    "faints": [],
+                    "errors": 0,
+                    "longestFaint": 0.0
+                },
+                {
+                    "index": 1,
+                    "outcome": "Died",
+                    "seconds": 4.798126220703125,
+                    "progress": 0.4950787425041199,
+                    "personality": "K:temkinli zıpla=0.08 mıknatıs=0.8 beklemez | M:pervasız zıpla=0.07 mıknatıs=0.3 bekler",
+                    "deaths": [
+                        {
+                            "who": "Kırmızı",
+                            "x": 18.858110427856447,
+                            "y": -5.4370927810668949,
+                            "near": "Spikes",
+                            "t": 4.751808166503906
+                        }
+                    ],
+                    "faints": [],
+                    "errors": 0,
+                    "longestFaint": 0.0
+                },
+                {
+                    "index": 2,
+                    "outcome": "Died",
+                    "seconds": 2.0979995727539064,
+                    "progress": 0.3359085023403168,
+                    "personality": "K:temkinli zıpla=0.08 mıknatıs=0.2 beklemez | M:temkinli zıpla=0.12 mıknatıs=0.7 bekler",
+                    "deaths": [
+                        {
+                            "who": "Mavi",
+                            "x": 4.11704158782959,
+                            "y": -4.303915500640869,
+                            "near": "LavaBastard",
+                            "t": 2.0530014038085939
+                        }
+                    ],
+                    "faints": [],
+                    "errors": 0,
+                    "longestFaint": 0.0
+                }
+            ],
+            "frames": 1943,
+            "hitches": 0,
+            "worstFrameMs": 13.851304054260254,
+            "frameMsSum": 2807.628173828125,
+            "worstX": 11.011631965637207,
+            "worstY": -4.056042194366455
+        },
+        {
+            "scene": "Level3",
+            "note": "",
+            "runs": [
+                {
+                    "index": 0,
+                    "outcome": "Died",
+                    "seconds": 11.882987976074219,
+                    "progress": 0.17375530302524568,
+                    "personality": "K:pervasız zıpla=0.09 mıknatıs=0.8 bekler | M:temkinli zıpla=0.11 mıknatıs=0.5 beklemez",
+                    "deaths": [
+                        {
+                            "who": "Mavi",
+                            "x": -7.870357513427734,
+                            "y": 6.8437347412109379,
+                            "near": "MagnetBullet",
+                            "t": 11.836296081542969
+                        }
+                    ],
+                    "faints": [],
+                    "errors": 0,
+                    "longestFaint": 0.0
+                },
+                {
+                    "index": 1,
+                    "outcome": "Died",
+                    "seconds": 5.7368316650390629,
+                    "progress": 0.16570916771888734,
+                    "personality": "K:temkinli zıpla=0.03 mıknatıs=0.2 bekler | M:pervasız zıpla=0.10 mıknatıs=0.3 beklemez",
+                    "deaths": [
+                        {
+                            "who": "Mavi",
+                            "x": -6.6015625,
+                            "y": 6.682390213012695,
+                            "near": "Spikes",
+                            "t": 5.691535949707031
+                        }
+                    ],
+                    "faints": [],
+                    "errors": 0,
+                    "longestFaint": 0.0
+                },
+                {
+                    "index": 2,
+                    "outcome": "Died",
+                    "seconds": 11.801017761230469,
+                    "progress": 0.17375530302524568,
+                    "personality": "K:temkinli zıpla=0.11 mıknatıs=0.7 bekler | M:temkinli zıpla=0.05 mıknatıs=0.7 beklemez",
+                    "deaths": [
+                        {
+                            "who": "Mavi",
+                            "x": -7.424748420715332,
+                            "y": 6.266412258148193,
+                            "near": "MagnetBullet",
+                            "t": 11.756507873535157
+                        }
+                    ],
+                    "faints": [],
+                    "errors": 0,
+                    "longestFaint": 0.0
+                }
+            ],
+            "frames": 5317,
+            "hitches": 0,
+            "worstFrameMs": 11.898398399353028,
+            "frameMsSum": 7346.51513671875,
+            "worstX": -15.346071243286133,
+            "worstY": 7.006494045257568
+        },
+        {
+            "scene": "Level4",
+            "note": "",
+            "runs": [
+                {
+                    "index": 0,
+                    "outcome": "Died",
+                    "seconds": 1.700225830078125,
+                    "progress": 0.313867449760437,
+                    "personality": "K:temkinli zıpla=0.11 mıknatıs=0.4 bekler | M:temkinli zıpla=0.10 mıknatıs=0.7 bekler",
+                    "deaths": [
+                        {
+                            "who": "Mavi",
+                            "x": 11.990958213806153,
+                            "y": -4.963543891906738,
+                            "near": "Spikes",
+                            "t": 1.654388427734375
+                        }
+                    ],
+                    "faints": [],
+                    "errors": 0,
+                    "longestFaint": 0.0
+                }
+            ],
+            "frames": 468,
+            "hitches": 0,
+            "worstFrameMs": 10.911699295043946,
+            "frameMsSum": 651.9180908203125,
+            "worstX": 15.328694343566895,
+            "worstY": -4.72678804397583
+        }
+    ],
+    "errorTexts": [],
+    "errorCounts": []
+}

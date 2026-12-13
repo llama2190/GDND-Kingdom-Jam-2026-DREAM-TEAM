@@ -6,8 +6,36 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
+    path: Assets/Scenes/FirstScene.unity
+    guid: f3ea29de86fc6254ebdad23df8403b81
+  - enabled: 1
+    path: Assets/Scenes/Tutorial.unity
+    guid: 2cbd6ee377602284f901670fbfcccb65
+  - enabled: 1
+    path: Assets/Scenes/Level1.unity
+    guid: 751352d994e02d445bf8e9f43bd39b1f
+  - enabled: 1
+    path: Assets/Scenes/Level2.unity
+    guid: f524aafd417515e4980e59acd14f806c
+  - enabled: 1
+    path: Assets/Scenes/Level3.unity
+    guid: 774f79062455fc944b4c78abc3c15718
+  - enabled: 1
+    path: Assets/Scenes/PlatformLevel1.unity
+    guid: a1f96c774e208ac44b5729d878545123
+  - enabled: 1
+    path: Assets/Scenes/Level4.unity
+    guid: 12627853c14814f48b57fc31b8e41bb4
+  - enabled: 1
+    path: Assets/Scenes/Level5.unity
+    guid: d7a05ec664132b049b1cdd3dd08870e3
+  - enabled: 1
+    path: Assets/Scenes/Level5.1VolcanoWalk.unity
+    guid: 5fd60645161a26b4b9238e6ac5fd0ff5
+  - enabled: 1
+    path: Assets/Scenes/Level6BOSS.unity
+    guid: 408795eb9a34ed748a1dc07153750fda
   m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
